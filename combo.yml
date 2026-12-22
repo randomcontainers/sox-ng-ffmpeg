@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/sox-ng package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/sox-ng instead.
+name: sox-ng-ffmpeg
+owner: sox-ng
+with: [ffmpeg]
